@@ -1,0 +1,32 @@
+{
+  "name": "server-management-platform",
+  "version": "1.0.0",
+  "description": "机房服务器管理平台前端",
+  "scripts": {
+    "dev": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "vue": "^2.6.14",
+    "vue-router": "^3.5.3",
+    "vuex": "^3.6.2",
+    "axios": "^0.27.2",
+    "element-ui": "^2.15.10",
+    "echarts": "^5.4.0",
+    "dayjs": "^1.11.6",
+    "nprogress": "^0.2.0",
+    "js-cookie": "^3.0.1"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^4.5.19",
+    "vue-template-compiler": "^2.6.14",
+    "sass": "^1.56.1",
+    "sass-loader": "^10.4.1"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
